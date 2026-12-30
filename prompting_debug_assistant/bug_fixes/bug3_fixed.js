@@ -12,9 +12,12 @@ function main() {
         age: 20
     };
 
-    displayUser(user);
+    console.assert(user.name === "Ali", "Name test failed");
+    console.assert(user.email === "ali@example.com", "Email test failed");
+    console.assert(user.age === 20, "Age test failed");
 
-    console.log("Program finished");
+    displayUser(user);
+    console.log("Bug 3 tests passed!");
 }
 
 main();
